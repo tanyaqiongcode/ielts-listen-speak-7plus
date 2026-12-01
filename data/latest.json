@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T08:53:31.860206+00:00",
+  "updated": "2026-12-01T16:30:24.645373+00:00",
   "feeds": [
     {
       "id": "bbc-6me",
@@ -55,7 +55,7 @@
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pfllv6.mp3"
         }
       ],
-      "fetched_at": "2026-11-30T08:53:31.860206+00:00"
+      "fetched_at": "2026-12-01T16:30:24.645373+00:00"
     },
     {
       "id": "bbc-globalnews",
@@ -119,6 +119,12 @@
       "url": "https://feeds.megaphone.fm/WMHY2232473209",
       "items": [
         {
+          "title": "The World’s Next Chess Prodigies Are Coming From This Asian Nation",
+          "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY9436633552.mp3",
+          "date": "Mon, 30 Nov 2026 18:03:00 -0000",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY9436633552.mp3"
+        },
+        {
           "title": "26 Years Later: The US Loses Its Measles-Free Status",
           "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY4396426804.mp3",
           "date": "Fri, 20 Nov 2026 12:38:00 -0000",
@@ -159,15 +165,9 @@
           "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY8258533932.mp3",
           "date": "Thu, 12 Nov 2026 14:10:00 -0000",
           "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY8258533932.mp3"
-        },
-        {
-          "title": "Why a History-Making Ocean Liner Is Being Sunk on Purpose",
-          "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY6932755406.mp3",
-          "date": "Wed, 11 Nov 2026 14:51:00 -0000",
-          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY6932755406.mp3"
         }
       ],
-      "fetched_at": "2026-11-30T08:53:31.860206+00:00"
+      "fetched_at": "2026-12-01T16:30:24.645373+00:00"
     }
   ]
 }
