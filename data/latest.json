@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T08:16:54.739113+00:00",
+  "updated": "2026-12-06T08:00:17.574461+00:00",
   "feeds": [
     {
       "id": "bbc-6me",
@@ -55,13 +55,25 @@
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pgs15w.mp3"
         }
       ],
-      "fetched_at": "2026-12-05T08:16:54.739113+00:00"
+      "fetched_at": "2026-12-06T08:00:17.574461+00:00"
     },
     {
       "id": "bbc-globalnews",
       "name": "BBC Global News Podcast",
       "url": "https://downloads.bbc.co.uk/podcasts/worldservice/globalnews/rss.xml",
       "items": [
+        {
+          "title": "US military executes Fort Hood killer by firing squad",
+          "link": "http://www.bbc.co.uk/programmes/p0prr3vv",
+          "date": "Sun, 06 Dec 2026 03:50:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prr3rh.mp3"
+        },
+        {
+          "title": "The Happy Pod: Alone for the holidays? Have lunch with 'Mrs Christmas'",
+          "link": "http://www.bbc.co.uk/programmes/p0prhpss",
+          "date": "Sat, 05 Dec 2026 12:00:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prhnbf.mp3"
+        },
         {
           "title": "Ex-Trump adviser John Bolton jailed",
           "link": "http://www.bbc.co.uk/programmes/p0prm60c",
@@ -97,21 +109,9 @@
           "link": "http://www.bbc.co.uk/programmes/p0pr215s",
           "date": "Wed, 02 Dec 2026 14:35:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pr1zyd.mp3"
-        },
-        {
-          "title": "British screen legend Michael Caine dies aged 93",
-          "link": "http://www.bbc.co.uk/programmes/p0pqyvr1",
-          "date": "Wed, 02 Dec 2026 05:29:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqyvdg.mp3"
-        },
-        {
-          "title": "North Korea leader on historic visit to China",
-          "link": "http://www.bbc.co.uk/programmes/p0pqvp84",
-          "date": "Tue, 01 Dec 2026 16:53:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqvndy.mp3"
         }
       ],
-      "fetched_at": "2026-12-05T08:16:54.739113+00:00"
+      "fetched_at": "2026-12-06T08:00:17.574461+00:00"
     },
     {
       "id": "cnn10",
@@ -167,7 +167,7 @@
           "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY7345720081.mp3"
         }
       ],
-      "fetched_at": "2026-12-05T08:16:54.739113+00:00"
+      "fetched_at": "2026-12-06T08:00:17.574461+00:00"
     }
   ]
 }
