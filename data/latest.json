@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T13:45:44.499666+00:00",
+  "updated": "2026-12-14T14:45:33.465729+00:00",
   "feeds": [
     {
       "id": "bbc-6me",
@@ -55,7 +55,7 @@
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0phyzz9.mp3"
         }
       ],
-      "fetched_at": "2026-12-13T13:45:44.499666+00:00"
+      "fetched_at": "2026-12-14T14:45:33.465729+00:00"
     },
     {
       "id": "bbc-globalnews",
@@ -119,6 +119,12 @@
       "url": "https://feeds.megaphone.fm/WMHY2232473209",
       "items": [
         {
+          "title": "Benjamin Netanyahu Ousted as Prime Minister of Israel",
+          "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY6681530908.mp3",
+          "date": "Mon, 14 Dec 2026 14:03:00 -0000",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY6681530908.mp3"
+        },
+        {
           "title": "New Data Shows the Planet Just Exceeded an Alarming Milestone for the First Time",
           "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY6787253312.mp3",
           "date": "Fri, 11 Dec 2026 12:56:00 -0000",
@@ -159,15 +165,9 @@
           "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY9019060146.mp3",
           "date": "Thu, 03 Dec 2026 17:00:00 -0000",
           "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY9019060146.mp3"
-        },
-        {
-          "title": "A Trio of Earthquakes Rattles North America From Alaska to Mexico",
-          "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY9502511698.mp3",
-          "date": "Wed, 02 Dec 2026 12:30:00 -0000",
-          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY9502511698.mp3"
         }
       ],
-      "fetched_at": "2026-12-13T13:45:44.499666+00:00"
+      "fetched_at": "2026-12-14T14:45:33.465729+00:00"
     }
   ]
 }
