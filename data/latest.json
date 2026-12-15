@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T14:45:33.465729+00:00",
+  "updated": "2026-12-15T19:46:58.017540+00:00",
   "feeds": [
     {
       "id": "bbc-6me",
@@ -55,13 +55,49 @@
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0phyzz9.mp3"
         }
       ],
-      "fetched_at": "2026-12-14T14:45:33.465729+00:00"
+      "fetched_at": "2026-12-15T19:46:58.017540+00:00"
     },
     {
       "id": "bbc-globalnews",
       "name": "BBC Global News Podcast",
       "url": "https://downloads.bbc.co.uk/podcasts/worldservice/globalnews/rss.xml",
       "items": [
+        {
+          "title": "Russia and Ukraine begin largest prisoner exchange",
+          "link": "http://www.bbc.co.uk/programmes/p0ptdf2t",
+          "date": "Tue, 15 Dec 2026 15:58:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptdd5f.mp3"
+        },
+        {
+          "title": "G20 summit overshadowed by Putin video call",
+          "link": "http://www.bbc.co.uk/programmes/p0pt9dlf",
+          "date": "Tue, 15 Dec 2026 06:00:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pt94hq.mp3"
+        },
+        {
+          "title": "Woman drugged and raped by husband speaks to BBC",
+          "link": "http://www.bbc.co.uk/programmes/p0pt6rqt",
+          "date": "Mon, 14 Dec 2026 16:41:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pt6pnc.mp3"
+        },
+        {
+          "title": "World leaders gathering in Florida ahead of G20 summit",
+          "link": "http://www.bbc.co.uk/programmes/p0pt39jq",
+          "date": "Mon, 14 Dec 2026 05:31:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pt398s.mp3"
+        },
+        {
+          "title": "The Global Story: The fake transcript that could upend the Ukraine peace talks",
+          "link": "http://www.bbc.co.uk/programmes/p0psq520",
+          "date": "Sun, 13 Dec 2026 20:00:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psq4hx.mp3"
+        },
+        {
+          "title": "Serbia in mourning after deadly explosion at weapons factory",
+          "link": "http://www.bbc.co.uk/programmes/p0pszkg4",
+          "date": "Sun, 13 Dec 2026 04:38:00 +0000",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pszjm0.mp3"
+        },
         {
           "title": "The Happy Pod: Birthday wishes to our baby, from the world",
           "link": "http://www.bbc.co.uk/programmes/p0psrhnh",
@@ -73,51 +109,21 @@
           "link": "http://www.bbc.co.uk/programmes/p0psvfxb",
           "date": "Sat, 12 Dec 2026 04:38:00 +0000",
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psxjkv.mp3"
-        },
-        {
-          "title": "Passport hacker: 'I wanted to expose security risk'",
-          "link": "http://www.bbc.co.uk/programmes/p0psrxh3",
-          "date": "Fri, 11 Dec 2026 16:16:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psrvm5.mp3"
-        },
-        {
-          "title": "Eisenkot ousts Netanyahu as Israeli PM",
-          "link": "http://www.bbc.co.uk/programmes/p0psnwbs",
-          "date": "Fri, 11 Dec 2026 06:02:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psnkgn.mp3"
-        },
-        {
-          "title": "2027 is predicted to be hottest year on record",
-          "link": "http://www.bbc.co.uk/programmes/p0psjx8c",
-          "date": "Thu, 10 Dec 2026 15:36:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psjtv8.mp3"
-        },
-        {
-          "title": "Nvidia cuts Jensen Huang's salary to $1",
-          "link": "http://www.bbc.co.uk/programmes/p0psfdyc",
-          "date": "Thu, 10 Dec 2026 05:39:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psfdqq.mp3"
-        },
-        {
-          "title": "An impromptu public holiday takes place in Iran",
-          "link": "http://www.bbc.co.uk/programmes/p0psbqfn",
-          "date": "Wed, 09 Dec 2026 16:08:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psbnyg.mp3"
-        },
-        {
-          "title": "Chinese executive accused of smuggling Nvidia chips to China",
-          "link": "http://www.bbc.co.uk/programmes/p0ps76x2",
-          "date": "Wed, 09 Dec 2026 05:34:00 +0000",
-          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps76k5.mp3"
         }
       ],
-      "fetched_at": "2026-12-12T15:00:23.257975+00:00"
+      "fetched_at": "2026-12-15T19:46:58.017540+00:00"
     },
     {
       "id": "cnn10",
       "name": "CNN 10",
       "url": "https://feeds.megaphone.fm/WMHY2232473209",
       "items": [
+        {
+          "title": "After Weeks of Silence, NASA Hears Back From Its Farthest Deep-Space Probe",
+          "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY3065938991.mp3",
+          "date": "Tue, 15 Dec 2026 13:45:00 -0000",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY3065938991.mp3"
+        },
         {
           "title": "Benjamin Netanyahu Ousted as Prime Minister of Israel",
           "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY6681530908.mp3",
@@ -159,15 +165,9 @@
           "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY2348644276.mp3",
           "date": "Fri, 04 Dec 2026 14:40:00 -0000",
           "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY2348644276.mp3"
-        },
-        {
-          "title": "How the World’s Most Popular Video Game Could Help Save Our Oceans",
-          "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY9019060146.mp3",
-          "date": "Thu, 03 Dec 2026 17:00:00 -0000",
-          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY9019060146.mp3"
         }
       ],
-      "fetched_at": "2026-12-14T14:45:33.465729+00:00"
+      "fetched_at": "2026-12-15T19:46:58.017540+00:00"
     }
   ]
 }
