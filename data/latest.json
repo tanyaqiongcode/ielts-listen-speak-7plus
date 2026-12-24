@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T06:25:34.199907+00:00",
+  "updated": "2026-12-24T06:35:52.145155+00:00",
   "feeds": [
     {
       "id": "bbc-6me",
@@ -55,7 +55,7 @@
           "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pk7c8b.mp3"
         }
       ],
-      "fetched_at": "2026-12-23T06:25:34.199907+00:00"
+      "fetched_at": "2026-12-24T06:35:52.145155+00:00"
     },
     {
       "id": "bbc-globalnews",
@@ -167,7 +167,7 @@
           "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY4816607168.mp3"
         }
       ],
-      "fetched_at": "2026-12-23T06:25:34.199907+00:00"
+      "fetched_at": "2026-12-24T06:35:52.145155+00:00"
     }
   ]
 }
